@@ -1,0 +1,1 @@
+How to build or install the application in your local environment
